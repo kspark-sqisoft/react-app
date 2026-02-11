@@ -69,3 +69,5 @@ bun add -D @tanstack/eslint-plugin-query
 bun add react-router-dom @types/react-router-dom
 
 bun add three @react-three/fiber @react-three/drei
+
+bun add @react-three/postprocessing
