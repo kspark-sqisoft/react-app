@@ -1,6 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { usePosts } from "../hooks/usePosts";
 import type { Post } from "../types/post";
+import { motion } from "motion/react";
 
 const PostPage = () => {
     const { data, isLoading, error } = usePosts();
@@ -9,6 +10,13 @@ const PostPage = () => {
 
     return (
         <div className="grid gap-4">
+            <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.8 }}
+            >
+                Posts
+            </motion.div>
             {data?.map((post: Post) => (
                 <Card key={post.id}>
                     <CardContent className="p-4">
